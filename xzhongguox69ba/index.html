@@ -1,0 +1,1057 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x中国x69_69文化社区_69数字生活平台</title>
+<meta name="description" content="x中国x69：聚焦69文化社区与数字生活服务，提供社区活动、榜单资讯、主题路线与用户共创内容，打造可信赖的69数字生活平台。">
+<meta name="keywords" content="x中国x69,69文化社区,69数字生活,69平台">
+<meta name="author" content="x中国x69">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1f4e79">
+<meta property="og:type" content="website">
+<meta property="og:title" content="x中国x69_69文化社区_69数字生活平台">
+<meta property="og:description" content="x中国x69聚焦69文化社区与数字生活服务，提供活动、榜单、路线与共创内容。">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4e79'/%3E%3Ctext x='32' y='42' font-size='26' text-anchor='middle' fill='%23f4b23f' font-family='Arial'%3E69%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2a6f9e;
+  --accent:#f4b23f;
+  --accent-2:#e08b2c;
+  --ink:#1b2a36;
+  --ink-2:#3d5262;
+  --muted:#6d8194;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --line:#dde6ee;
+  --ok:#2e8b57;
+  --shadow:0 10px 30px rgba(31,78,121,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#1b2a36}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  background:linear-gradient(120deg,#153a5c 0%,var(--brand) 45%,var(--brand-2) 100%);
+  color:#eaf3fa;
+  font-size:.86rem;
+  padding:.5rem 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;align-items:center}
+.topbar strong{color:var(--accent)}
+
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 14px rgba(31,78,121,.06);
+}
+.head-row{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:var(--accent);display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,78,121,.28);
+}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .3rem .28rem .85rem;min-width:180px;
+}
+.search input{
+  border:0;background:transparent;font:inherit;font-size:.92rem;color:var(--ink);
+  padding:.3rem 0;width:100%;min-width:60px;
+}
+.search input:focus{outline:none}
+.search button{
+  border:0;cursor:pointer;font:inherit;font-size:.86rem;font-weight:700;
+  background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .95rem;
+  transition:background .2s ease,transform .2s ease;
+}
+.search button:hover{background:var(--brand-2);transform:translateY(-1px)}
+
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.42rem .7rem;font-size:1rem;cursor:pointer;font-weight:700;
+  transition:background .2s ease;
+}
+.nav-toggle:hover{background:#eef4fa}
+
+nav.mainnav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.mainnav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.93rem;font-weight:600;
+  color:var(--ink-2);transition:background .2s ease,color .2s ease;
+}
+nav.mainnav a:hover,nav.mainnav a:focus{background:#e8f1f9;color:var(--brand);text-decoration:none}
+nav.mainnav a.active{background:var(--brand);color:#fff}
+
+/* ---------- 英雄区 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% 8%,rgba(244,178,63,.24),transparent 62%),
+    linear-gradient(140deg,#173d61 0%,#1f4e79 48%,#2a6f9e 100%);
+  color:#eaf3fa;padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:70%;
+  background:radial-gradient(circle,rgba(255,255,255,.09),transparent 60%);pointer-events:none;
+}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.85rem);line-height:1.32;margin:0 0 1rem;font-weight:800;
+  letter-spacing:.4px;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.02rem;color:#cfe0ee;max-width:52ch;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  border-radius:999px;padding:.72rem 1.5rem;font:inherit;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#1b2a36;box-shadow:0 8px 22px rgba(244,178,63,.34)}
+.btn-primary:hover{background:#ffc457;transform:translateY(-2px);text-decoration:none;color:#1b2a36}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf3fa;border-color:rgba(234,243,250,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(8,26,42,.42);border:1px solid rgba(255,255,255,.16)}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.6rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.09);border:1px solid rgba(234,243,250,.18);
+  border-radius:12px;padding:.6rem .7rem;text-align:center;
+}
+.hero-stats b{display:block;font-size:1.22rem;color:var(--accent);line-height:1.3}
+.hero-stats span{font-size:.78rem;color:#cfe0ee}
+
+/* ---------- 通用区块 ---------- */
+section{padding:3.4rem 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:70ch;margin-bottom:2rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--accent-2);text-transform:uppercase;margin-bottom:.4rem;
+}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;line-height:1.4;font-weight:800;
+}
+.sec-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:.7rem;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.97rem}
+
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);border-color:#bcd4e8;
+  box-shadow:0 18px 38px rgba(31,78,121,.16);
+}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;line-height:1.5}
+.card p{margin:.4rem 0 0;color:var(--ink-2);font-size:.93rem}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#e8f1f9,#d3e5f4);color:var(--brand);font-size:1.1rem;font-weight:800;
+  margin-bottom:.6rem;
+}
+
+/* ---------- 标签筛选 ---------- */
+.tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .2s ease;
+}
+.tag:hover{background:#e8f1f9;border-color:#bcd4e8;color:var(--brand);transform:translateY(-1px)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,78,121,.24)}
+.filter-empty{
+  display:none;padding:1.4rem;border:1px dashed #c4d6e6;border-radius:14px;
+  color:var(--muted);font-size:.92rem;text-align:center;background:#fbfdff;
+}
+.filter-empty.show{display:block}
+
+/* ---------- 文章列表 ---------- */
+.article-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.article-card figure{margin:0;position:relative;overflow:hidden}
+.article-card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.article-card:hover figure img{transform:scale(1.06)}
+.article-card .badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(31,78,121,.9);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+}
+.article-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.article-body h3{margin:0 0 .5rem;font-size:1.05rem}
+.article-body .meta{font-size:.8rem;color:var(--muted);margin-bottom:.55rem}
+.article-body p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink-2)}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.5rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  font:inherit;font-size:.82rem;font-weight:600;border-radius:999px;padding:.34rem .8rem;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .2s ease;
+}
+.mini-btn:hover{background:#eef4fa;border-color:#bcd4e8;color:var(--brand);transform:translateY(-1px)}
+.mini-btn.liked{background:#fff3df;border-color:var(--accent);color:#a86413}
+.mini-btn.saved{background:#e8f6ee;border-color:#9fd6b6;color:var(--ok)}
+.mini-btn.copied{background:#e8f1f9;border-color:#9cc3e0;color:var(--brand)}
+
+/* ---------- 时间线 ---------- */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  position:relative;padding:1.1rem 1.2rem 1.1rem 3.2rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.timeline li:hover{transform:translateX(4px);box-shadow:0 14px 30px rgba(31,78,121,.14)}
+.timeline li::before{
+  content:"";position:absolute;left:1.25rem;top:1.4rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(244,178,63,.24);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:800;color:var(--accent-2);letter-spacing:.4px}
+.timeline h3{margin:.25rem 0 .35rem;font-size:1rem}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:#fff;cursor:pointer;
+  font:inherit;font-weight:700;font-size:.98rem;color:var(--ink);
+  padding:1rem 1.15rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s ease;
+}
+.faq-q:hover{background:#f3f8fd}
+.faq-q .chev{
+  flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  background:#e8f1f9;color:var(--brand);font-size:.85rem;transition:transform .28s ease,background .2s ease;
+}
+.faq-item.open .faq-q .chev{transform:rotate(180deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+
+/* ---------- 评论 ---------- */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;box-shadow:var(--shadow)}
+.comment-box h3{margin:0 0 .8rem;font-size:1rem}
+.cmt-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.cmt-list li{
+  padding:.75rem .9rem;background:var(--bg);border-radius:12px;border:1px solid var(--line);
+  font-size:.9rem;color:var(--ink-2);
+}
+.cmt-list b{color:var(--brand);font-weight:700}
+#cmtForm{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+#cmtForm input{
+  flex:1 1 200px;border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;
+  font:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+}
+#cmtForm input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(42,111,158,.16)}
+#cmtForm button{border:0;border-radius:999px;padding:.55rem 1.3rem;font:inherit;font-weight:700;font-size:.92rem;background:var(--brand);color:#fff;cursor:pointer;transition:background .2s ease}
+#cmtForm button:hover{background:var(--brand-2)}
+
+/* ---------- 数据条 ---------- */
+.stat-band{background:linear-gradient(120deg,#173d61,#2a6f9e);color:#eaf3fa;border-radius:22px;padding:2rem 1.6rem}
+.stat-band .grid-3{gap:1rem}
+.stat-band .stat{text-align:center;padding:.5rem}
+.stat-band .stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--accent);line-height:1.2}
+.stat-band .stat span{font-size:.86rem;color:#cfe0ee}
+
+/* ---------- 页脚 ---------- */
+footer.site-foot{
+  background:#12293d;color:#b9cbdb;padding:2.8rem 0 1.4rem;margin-top:1rem;
+}
+footer.site-foot h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.4px}
+footer.site-foot a{color:#b9cbdb}
+footer.site-foot a:hover{color:var(--accent)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid p{color:#8fa6ba;font-size:.88rem;margin:.6rem 0 0}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.foot-bottom{
+  border-top:1px solid rgba(185,203,219,.16);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1rem;justify-content:space-between;font-size:.82rem;color:#7f96ab;
+}
+
+/* ---------- 回到顶部 & Toast ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(31,78,121,.34);opacity:0;pointer-events:none;
+  transform:translateY(10px);transition:opacity .25s ease,transform .25s ease,background .2s ease;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:var(--brand-2)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,14px);
+  background:#12293d;color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 28px rgba(18,41,61,.36);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:90;max-width:86vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 弹窗 ---------- */
+.modal{
+  position:fixed;inset:0;background:rgba(10,26,40,.62);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal.show{display:flex}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(8,26,42,.4);animation:pop .22s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+.modal-panel h3{margin:0 0 .6rem;font-size:1.08rem}
+.modal-panel p{margin:0 0 1rem;font-size:.93rem;color:var(--ink-2)}
+.modal-panel .row{display:flex;justify-content:flex-end;gap:.6rem}
+.modal-panel .row button{
+  border-radius:999px;padding:.5rem 1.2rem;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);transition:all .2s ease;
+}
+.modal-panel .row button.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.modal-panel .row button:hover{transform:translateY(-1px)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem}
+  .hero{padding:3.2rem 0 2.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .head-row{flex-wrap:wrap;gap:.7rem}
+  .search{order:3;flex:1 1 100%;margin-left:0}
+  .nav-toggle{display:block;margin-left:auto}
+  nav.mainnav{flex-basis:100%;display:none}
+  nav.mainnav.open{display:block;padding-bottom:.5rem}
+  nav.mainnav ul{flex-direction:column;gap:.15rem}
+  nav.mainnav a{padding:.62rem .9rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.5rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .stat-band{padding:1.5rem 1rem}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .logo{font-size:1.08rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"x中国x69",
+  "alternateName":"69文化社区",
+  "url":"https://www.example.com/",
+  "description":"x中国x69是面向中文用户的69文化社区与数字生活平台，提供社区榜单、主题路线、共创内容与活动资讯。",
+  "foundingDate":"2019-09-06",
+  "areaServed":"CN",
+  "sameAs":[]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"x中国x69",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>更新时间：<strong>2026年12月3日</strong> · 69文化社区内容季正在进行</span>
+    <span>服务热线：400-000-6969 · 工作日 09:00-18:00</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="logo" href="#top" aria-label="x中国x69 首页">
+      <span class="mark">69</span>x中国x69
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌定位</a></li>
+        <li><a href="#services">社区服务</a></li>
+        <li><a href="#feed">精选内容</a></li>
+        <li><a href="#events">活动日历</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+
+    <form class="search" id="searchForm" role="search" onsubmit="return false;">
+      <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">搜索</label>
+      <input id="q" type="search" placeholder="搜索 69 社区内容…" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <p style="font-size:.82rem;letter-spacing:2px;color:#f4b23f;font-weight:800;margin:0 0 .6rem">X 中国 · 69 数字生活平台</p>
+        <h1 id="heroTitle">x中国x69：把<em>69文化社区</em>做成可信赖的<em>数字生活</em>入口</h1>
+        <p class="lead">从社区故事到主题路线，从榜单资讯到用户共创，x中国x69 用长期主义的编辑标准和真实用户反馈，为中文用户整理值得收藏的 69 文化内容与生活方式参考。</p>
+        <div class="hero-actions">
+          <a href="#feed" class="btn btn-primary">浏览精选内容 →</a>
+          <a href="#services" class="btn btn-ghost">了解社区服务</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>68,400+</b><span>注册社区成员</span></div>
+          <div><b>1,920</b><span>已发布原创专题</span></div>
+          <div><b>96.4%</b><span>内容满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=70"
+             alt="x中国x69 社区成员在城市空间中围绕 69 文化主题进行共创讨论" width="1200" height="825" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 品牌定位 ============ -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Positioning</span>
+        <h2 id="aboutTitle">我们理解的 69 文化：有序、开放、可被引用</h2>
+        <p>69 不是一句口号，而是一套关于节奏与秩序的共识：六分沉淀、九分耐心。x中国x69 以中文语境下的文化梳理为起点，建立内容、社区与线下活动三层结构，让每一个进入的人都能找到自己的位置。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">⑥</div>
+          <h3>内容沉淀</h3>
+          <p>每一条 69 文化社区内容都经过编辑复核、来源标注与修订记录留痕。我们更愿意慢一点，也要把事实、背景与观点分开呈现，方便读者引用与再创作。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⑨</div>
+          <h3>社区共建</h3>
+          <p>注册成员可以投稿、评论、标注勘误，也可以为专题投票排序。x中国x69 的榜单不靠单一编辑判断，而是结合用户行为数据与人工评审的双轨机制。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">＋</div>
+          <h3>线下连接</h3>
+          <p>每月固定的城市共读、主题路线与小型分享会，让 69 数字生活从屏幕延伸到真实空间。活动报名、签到与回顾均在平台内完成，体验连续不割裂。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 社区服务 ============ -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community Services</span>
+        <h2 id="servicesTitle">x中国x69 提供的四类核心服务</h2>
+        <p>无论你是想系统了解 69 文化背景的内容读者，还是希望参与共建的创作者，平台都准备了对应的入口与工具。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="icon" aria-hidden="true">榜</div>
+          <h3>69 文化榜单与专题库</h3>
+          <p>按题材、城市、时间三维度整理的专题库，覆盖影像、出版、设计、空间与生活方式五个方向。每个专题配有编辑导读、时间线与延伸阅读，帮助读者在十分钟内建立完整认知框架。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">路</div>
+          <h3>主题路线与城市地图</h3>
+          <p>由本地策展人与社区成员共同维护的路线图，标注了与 69 文化相关的书店、展陈空间、老建筑与小型工作室。路线支持收藏、离线查看与同行协作，适合周末短途安排。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">创</div>
+          <h3>创作者投稿与共创</h3>
+          <p>开放投稿入口，接受图文、摄影与短评三类稿件。平台提供选题建议、结构模板与版权说明，投稿通过后进入编辑流程，作者可获得署名、稿酬与线下活动优先席位。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">问</div>
+          <h3>问答与勘误反馈</h3>
+          <p>面向所有用户开放的问答区，回答由社区成员与特邀编辑共同维护。发现内容错误可一键提交勘误，经核实后会在原文标注修订时间，保证 69 内容持续准确。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 精选内容 + 标签筛选 ============ -->
+  <section id="feed" class="alt" aria-labelledby="feedTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Curated Feed</span>
+        <h2 id="feedTitle">本周精选：69 文化社区的高频话题</h2>
+        <p>用标签快速筛选你感兴趣的方向，也可以直接搜索关键词。所有内容均来自平台编辑与社区投稿的公开选题。</p>
+      </div>
+
+      <div class="tags" id="tagBar" role="group" aria-label="内容标签筛选">
+        <button class="tag active" data-tag="all">全部</button>
+        <button class="tag" data-tag="影像">影像</button>
+        <button class="tag" data-tag="出版">出版</button>
+        <button class="tag" data-tag="设计">设计</button>
+        <button class="tag" data-tag="空间">空间</button>
+        <button class="tag" data-tag="生活">生活</button>
+      </div>
+
+      <div class="filter-empty" id="filterEmpty">没有匹配的内容，换个关键词或标签试试。</div>
+
+      <div class="grid grid-3" id="feedGrid">
+
+        <article class="card article-card" data-tag="影像" data-title="69 文化影像专题 城市夜行 记录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+                 alt="69 文化影像专题中拍摄的城市夜间街道与行人光影" width="800" height="500" loading="lazy">
+            <span class="badge">影像</span>
+          </figure>
+          <div class="article-body">
+            <h3>夜行六十九：用一组照片记录城市的另一面</h3>
+            <div class="meta">2026-12-01 · 编辑 林澈 · 约 8 分钟</div>
+            <p>摄影师用 69 个夜晚完成一次城市观察计划，从站台到便利店，从回廊到天台，把 69 文化的节奏感落到具体的地理坐标上。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="128">♡ 喜欢 <span class="num">128</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-title="夜行六十九：用一组照片记录城市的另一面">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="出版" data-title="69 文化出版 独立书店 长文">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70"
+                 alt="独立书店书架上陈列的 69 文化主题出版物与刊物" width="800" height="500" loading="lazy">
+            <span class="badge">出版</span>
+          </figure>
+          <div class="article-body">
+            <h3>从刊号到书架：69 文化出版物的十年变迁</h3>
+            <div class="meta">2026-11-28 · 编辑 周观 · 约 11 分钟</div>
+            <p>梳理近十年 69 文化主题出版物的退潮与回潮，访谈四家独立出版机构，讨论小开本、短周期与社群发行的现实可能。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="96">♡ 喜欢 <span class="num">96</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-title="从刊号到书架：69 文化出版物的十年变迁">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="设计" data-title="69 数字生活 界面设计 视觉系统">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=70"
+                 alt="设计师在屏幕上推敲 69 数字生活平台的界面配色与排版" width="800" height="500" loading="lazy">
+            <span class="badge">设计</span>
+          </figure>
+          <div class="article-body">
+            <h3>69 数字生活的界面语言：克制比风格更重要</h3>
+            <div class="meta">2026-11-24 · 编辑 苏迟 · 约 7 分钟</div>
+            <p>一次平台改版复盘，说明为什么我们放弃了高对比的装饰元素，转而用层级、留白与可读性来解决信息密度问题。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="74">♡ 喜欢 <span class="num">74</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-title="69 数字生活的界面语言：克制比风格更重要">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="空间" data-title="69 文化社区 城市空间 公共空间">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70"
+                 alt="69 文化社区合作的老建筑改造共享空间室内场景" width="800" height="500" loading="lazy">
+            <span class="badge">空间</span>
+          </figure>
+          <div class="article-body">
+            <h3>老建筑里的新秩序：四处 69 主题空间的开放笔记</h3>
+            <div class="meta">2026-11-19 · 编辑 何西 · 约 9 分钟</div>
+            <p>走进四座改造后的闲置厂房与旧邮电所，观察空间如何承载社区活动、展览与共读，并记录运营者的成本与坚持。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="112">♡ 喜欢 <span class="num">112</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-title="老建筑里的新秩序：四处 69 主题空间的开放笔记">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="生活" data-title="69 数字生活 日常习惯 时间管理">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70"
+                 alt="桌面上的笔记本与咖啡，呈现 69 数字生活的日常节奏" width="800" height="500" loading="lazy">
+            <span class="badge">生活</span>
+          </figure>
+          <div class="article-body">
+            <h3>六分沉淀、九分耐心：一份可执行的日常清单</h3>
+            <div class="meta">2026-11-15 · 编辑 林澈 · 约 6 分钟</div>
+            <p>把 69 文化中的节奏感翻译成每天可落地的小动作：记录、回看、整理与留白，帮助社区成员减少无效忙碌。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="143">♡ 喜欢 <span class="num">143</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-title="六分沉淀、九分耐心：一份可执行的日常清单">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="影像" data-title="69 文化社区 纪实摄影 人物访谈">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1506459225024-1428097a7e18?auto=format&fit=crop&w=800&q=70"
+                 alt="69 文化社区纪实摄影中的人物肖像与环境背景" width="800" height="500" loading="lazy">
+            <span class="badge">影像</span>
+          </figure>
+          <div class="article-body">
+            <h3>镜头背后：三位社区成员的 69 文化观察手记</h3>
+            <div class="meta">2026-11-10 · 编辑 周观 · 约 10 分钟</div>
+            <p>三位长期投稿的社区成员分享各自的拍摄方法、选题来源与取舍标准，也谈到在平台内接受用户反馈后的调整过程。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="88">♡ 喜欢 <span class="num">88</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-title="镜头背后：三位社区成员的 69 文化观察手记">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 活动日历 / 时间线 ============ -->
+  <section id="events" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Events &amp; Timeline</span>
+        <h2 id="eventsTitle">近期动态：69 文化社区正在发生的事</h2>
+        <p>以下为平台已确认排期的公开活动与内容更新，报名入口同步开放，名额以实际发布为准。</p>
+      </div>
+
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-14">2026年12月14日 · 周六</time>
+          <h3>69 文化社区年度共创会</h3>
+          <p>面向注册成员开放的线下共创会，围绕明年选题方向进行分组讨论，产出将直接进入 69 文化社区年度选题池。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-21">2026年12月21日 · 周六</time>
+          <h3>主题路线发布：城市旧邮路专题</h3>
+          <p>新增一条 69 主题城市路线，串联三处旧邮电设施与两家独立书店，支持平台内收藏与离线查看。</p>
+        </li>
+        <li>
+          <time datetime="2027-01-09">2027年1月9日 · 周六</time>
+          <h3>69 数字生活年度问答直播</h3>
+          <p>编辑团队与特邀社区成员共同回应年度高频提问，直播回顾会整理为图文版本归档至专题库。</p>
+        </li>
+        <li>
+          <time datetime="2027-01-18">2027年1月18日 · 周一</time>
+          <h3>内容季投稿通道关闭与评审启动</h3>
+          <p>本期 69 文化投稿进入评审阶段，评审结果将在平台内通知作者，并同步更新至创作者主页。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 数据带 ============ -->
+  <section aria-labelledby="dataTitle" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="dataTitle" style="position:absolute;left:-9999px">平台数据</h2>
+      <div class="stat-band">
+        <div class="grid grid-3">
+          <div class="stat"><b>68,400+</b><span>累计注册成员</span></div>
+          <div class="stat"><b>1,920</b><span>原创专题与稿件</span></div>
+          <div class="stat"><b>46</b><span>合作策展人与编辑</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 用户评价 + 评论 ============ -->
+  <section class="alt" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community Voice</span>
+        <h2 id="voiceTitle">社区成员怎么评价 x中国x69</h2>
+        <p>我们保留真实反馈与必要批评，也欢迎你在下方直接补充观点。</p>
+      </div>
+
+      <div class="grid grid-3" style="margin-bottom:1.6rem">
+        <article class="card">
+          <p style="color:var(--ink)">“第一次认真读完一个 69 文化专题，是那份城市路线图。它不急着下结论，先把资料摆清楚，再给阅读顺序，这一点很难得。”</p>
+          <p style="margin-top:.9rem;color:var(--muted);font-size:.84rem">— 社区成员 @阿舸，加入 14 个月</p>
+        </article>
+        <article class="card">
+          <p style="color:var(--ink)">“投稿流程比预想清晰，编辑会在三天内给结构化建议。改过两稿之后，我对选题的判断稳了很多。”</p>
+          <p style="margin-top:.9rem;color:var(--muted);font-size:.84rem">— 社区成员 @南禾，影像作者</p>
+        </article>
+        <article class="card">
+          <p style="color:var(--ink)">“勘误功能是真会被处理的。我指出一处年份错误，第二天原文就更新了，还标了修订日期，这让人愿意继续贡献。”</p>
+          <p style="margin-top:.9rem;color:var(--muted);font-size:.84rem">— 社区成员 @陆三，图书编辑</p>
+        </article>
+      </div>
+
+      <div class="comment-box">
+        <h3>说说你的看法</h3>
+        <ul class="cmt-list" id="cmtList">
+          <li><b>@青棠</b>：希望 69 文化社区能多做一些出版方向的深度长文，现在这类内容还是偏少。</li>
+          <li><b>@木签</b>：主题路线的离线功能很实用，周末直接照着走就行。</li>
+          <li><b>@小满</b>：建议给新成员做一个 69 内容入门引导，第一次进来容易找不到入口。</li>
+        </ul>
+        <form id="cmtForm" onsubmit="return false;">
+          <input id="cmtInput" type="text" placeholder="留下你的观点或建议…" maxlength="120" aria-label="评论内容">
+          <button type="submit">发表评论</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于 x中国x69 的常见问题</h2>
+        <p>整理自社区问答区的高频提问，若仍无答案，可通过页脚联系方式反馈。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>x中国x69 是一个什么样的社区平台？</span>
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>x中国x69 是面向中文用户的 69 文化社区与数字生活平台，提供专题内容、主题路线、活动日历与投稿共创四类服务。平台侧重复原资料与来源标注，鼓励读者在理解背景之后再形成自己的判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>如何参与投稿或成为社区成员？</span>
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>注册后可进入创作者主页提交图文、摄影或短评稿件，平台提供选题建议与结构模板。稿件通过初审后进入编辑流程，作者获得署名与稿酬，并优先参与线下活动。当前内容季投稿通道开放至 2027 年 1 月 18 日。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>69 文化主题路线可以在没有网络时查看吗？</span>
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>可以。主题路线支持收藏后离线查看，包含地点说明、开放时间与交通提示。遇到临时闭馆或时间变动，平台会在路线详情页标注更新日期，建议出行前再次确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>发现内容有错误，如何反馈？</span>
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>任意内容页均提供勘误入口，提交后由编辑与社区成员共同核实。经确认的修订会在原文标注修订时间与说明，保证 69 文化社区内容的持续准确性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>x中国x69</h4>
+        <p>x中国x69 是面向中文用户的 69 文化社区与数字生活平台，以内容沉淀、社区共建与线下连接为核心，持续整理值得收藏与引用的 69 文化资料。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">品牌定位</a></li>
+          <li><a href="#services">社区服务</a></li>
+          <li><a href="#feed">精选内容</a></li>
+          <li><a href="#events">活动日历</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#feed">69 文化影像专题</a></li>
+          <li><a href="#feed">出版与独立书店</a></li>
+          <li><a href="#feed">数字生活与设计</a></li>
+          <li><a href="#feed">城市空间路线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>服务热线：400-000-6969</li>
+          <li>合作邮箱：hello@example.com</li>
+          <li>办公时间：周一至周五 09:00-18:00</li>
+          <li><button class="mini-btn" id="reportBtn" style="margin-top:.3rem">内容举报与反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 x中国x69 · 保留所有权利</span>
+      <span>更新时间：2026年12月3日 · 页面内容仅用于品牌展示</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <h3 id="reportTitle">举报与反馈</h3>
+    <p>我们已收到你关于 x中国x69 内容质量的反馈通道。请描述具体问题，编辑团队会在两个工作日内核对并处理。</p>
+    <div class="row">
+      <button type="button" data-close="reportModal">取消</button>
+      <button type="button" class="primary" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.mainnav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(sec){ if(sec.offsetTop <= pos) current = sec; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* ---------- 标签筛选 ---------- */
+  var tagBar = document.getElementById('tagBar');
+  var grid = document.getElementById('feedGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.article-card'));
+  var emptyEl = document.getElementById('filterEmpty');
+  var currentTag = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var qOk = !currentQuery || text.indexOf(currentQuery) !== -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyEl.classList.toggle('show', shown === 0);
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+  });
+
+  /* ---------- 搜索过滤 ---------- */
+  var qInput = document.getElementById('q');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = qInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentQuery){
+      var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      if(visible === 0){ toast('未找到与「' + qInput.value.trim() + '」相关的内容'); }
+      else { toast('已筛选出 ' + visible + ' 条相关内容'); }
+    } else {
+      toast('已恢复全部内容');
+    }
+    var feed = document.getElementById('feed');
+    if(feed) feed.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  searchBtn.addEventListener('click', doSearch);
+  qInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  qInput.addEventListener('input', function(){
+    if(qInput.value.trim() === ''){ currentQuery = ''; applyFilter(); }
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? n + 1 : Math.max(n - 1, 0);
+      btn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      toast(liked ? '已添加到喜欢列表' : '已取消喜欢');
+      return;
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏到个人清单' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var url = location.origin + location.pathname + '#feed';
+      var title = btn.dataset.title || 'x中国x69';
+      var done = function(){
+        btn.classList.add('copied');
+        btn.textContent = '✓ 已复制';
+        toast('链接已复制：' + title.slice(0, 12) + '…');
+        setTimeout(function(){
+          btn.classList.remove('copied');
+          btn.textContent = '⧉ 复制链接';
+        }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+      return;
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var willOpen = !item.classList.contains('open');
+    faqList.querySelectorAll('.faq-item').forEach(function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(willOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* ---------- 评论展开/提交 ---------- */
+  var cmtForm = document.getElementById('cmtForm');
+  var cmtInput = document.getElementById('cmtInput');
+  var cmtList = document.getElementById('cmtList');
+  cmtForm.addEventListener('submit', function(){
+    var val = cmtInput.value.trim();
+    if(!val){ toast('请先输入评论内容'); return; }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '@新成员';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode('：' + val));
+    cmtList.insertBefore(li, cmtList.firstChild);
+    cmtInput.value = '';
+    toast('评论已发布，感谢参与 69 文化社区讨论');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 举报反馈弹窗 ---------- */
+  var reportModal = document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    reportModal.classList.add('show');
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    reportModal.classList.remove('show');
+    toast('反馈已提交，编辑团队将在两个工作日内处理');
+  });
+  reportModal.addEventListener('click', function(e){
+    if(e.target === reportModal || e.target.dataset.close === 'reportModal'){
+      reportModal.classList.remove('show');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') reportModal.classList.remove('show');
+  });
+
+})();
+</script>
+
+</body>
+</html>
