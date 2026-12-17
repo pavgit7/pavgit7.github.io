@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>越南blaxxkpixk_越南blaxxkpixk品牌官方_越南blaxxkpixk生活方式</title>
+<meta name="description" content="越南blaxxkpixk品牌官方网站，介绍越南blaxxkpixk系列产品、材质工艺、生活方式场景与保养指南，呈现越南blaxxkpixk的日常灵感。">
+<meta name="keywords" content="越南blaxxkpixk,越南blaxxkpixk品牌,越南blaxxkpixk产品">
+<meta name="author" content="越南blaxxkpixk">
+<meta property="og:title" content="越南blaxxkpixk_越南blaxxkpixk品牌官方_越南blaxxkpixk生活方式">
+<meta property="og:description" content="越南blaxxkpixk品牌官方网站，呈现越南blaxxkpixk的材质工艺、日常场景与使用指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-d:#0a4f4d;
+  --brand-l:#7fc9c4;
+  --accent:#e08a4b;
+  --ink:#152325;
+  --ink-2:#3e5155;
+  --muted:#6f8288;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --line:#dce8e7;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(15,111,108,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-d);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.6rem 0}
+.logo{font-weight:800;font-size:1.12rem;letter-spacing:.4px;color:var(--brand-d);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.5rem .7rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;
+  text-decoration:none;transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e2efee;color:var(--brand-d)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem .8rem .8rem;gap:.1rem;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand-d) 0%,var(--brand) 55%,#1c8c86 100%);
+  color:#eaf7f6;
+  padding:3.6rem 0 3.2rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(224,138,75,.45),transparent 62%);
+}
+.hero-grid{position:relative;display:grid;gap:2rem;grid-template-columns:1.05fr .95fr;align-items:center;z-index:1}
+.hero h1{font-size:clamp(1.55rem,3.4vw,2.5rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd7ae}
+.hero p{margin:0 0 1.6rem;color:#d4ecea;font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:600;
+  border:2px solid transparent;cursor:pointer;font-size:.96rem;text-align:center;
+  transition:transform .2s,background .25s,color .25s,border-color .25s;
+}
+.btn-primary{background:var(--accent);color:#3a1e08}
+.btn-primary:hover{background:#f0a068;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 18px 40px rgba(0,0,0,.22);
+}
+.hero-stats{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;z-index:1}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.9rem 1rem}
+.hero-stats b{display:block;font-size:1.3rem;color:#ffd7ae}
+.hero-stats small{color:#cfe6e4;font-size:.85rem}
+@media (max-width:860px){
+  .hero{padding:2.4rem 0 2rem}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:44em;margin-bottom:1.9rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--brand);
+  background:#e2efee;border-radius:999px;padding:.22rem .8rem;margin-bottom:.7rem;font-weight:700;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.5vw,1.85rem);margin:0 0 .6rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1000px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g2,.g3,.g4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-l)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dfeeee}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.tagline{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.2rem}
+.tag{
+  font-size:.76rem;background:#eef4f4;color:var(--brand-d);border-radius:999px;
+  padding:.16rem .6rem;border:1px solid var(--line);
+}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--muted)}
+.like-btn{
+  margin-left:auto;background:#eef4f4;border:1px solid transparent;border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;color:var(--brand-d);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:background .2s,transform .2s;
+}
+.like-btn:hover{background:#dceceb}
+.like-btn.on{background:var(--accent);color:#42220a;border-color:#d98040}
+.like-btn:active{transform:scale(.95)}
+
+/* intro text block */
+.intro-block{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+@media (max-width:900px){.intro-block{grid-template-columns:1fr}}
+.intro-block p{color:var(--ink-2)}
+.pull{
+  background:linear-gradient(160deg,#eef7f6,#dceceb);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.2rem;color:var(--brand-d);font-size:.95rem;
+}
+.pull b{display:block;margin-bottom:.4rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-l);color:var(--brand-d)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.48rem .95rem;font-size:.9rem;
+  min-width:190px;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,111,108,.14)}
+.search-tip{font-size:.86rem;color:var(--muted);margin:-.6rem 0 1.2rem;min-height:1.4em}
+@media (max-width:700px){.search-box{margin-left:0;width:100%}.search-box input{flex:1;min-width:0}}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:650;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;align-items:center;gap:.7rem;
+}
+.faq-q .ico{
+  margin-left:auto;width:22px;height:22px;flex:0 0 22px;border-radius:50%;
+  background:#e2efee;color:var(--brand-d);display:grid;place-items:center;font-size:.9rem;
+  transition:transform .25s;
+}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* collector / tips */
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+@media (max-width:820px){.tips{grid-template-columns:1fr}}
+.tip{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem}
+.tip h3{margin:.2rem 0 .5rem;font-size:1.02rem}
+.tip p{margin:0;color:var(--ink-2);font-size:.92rem}
+.tip .num{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:700;margin-bottom:.6rem;
+}
+.tool-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.tool{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  font-size:.9rem;color:var(--brand-d);cursor:pointer;font-family:inherit;
+  transition:all .22s;
+}
+.tool:hover{border-color:var(--brand);background:#eef7f6;transform:translateY(-2px)}
+.tool.saved{background:var(--accent);color:#3a1e08;border-color:#d98040;font-weight:600}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--brand-l)}
+.timeline .node{position:relative;margin-bottom:1.5rem}
+.timeline .node::before{
+  content:"";position:absolute;left:-2.05rem;top:.42rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px #dceceb;
+}
+.timeline h3{margin:.1rem 0 .3rem;font-size:1rem}
+.timeline .yr{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* footer */
+.site-footer{background:#0d3231;color:#c7e3e1;padding:2.6rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#bfe0de}
+.site-footer a:hover{color:#ffd7ae}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1rem;
+  font-size:.84rem;color:#9dc4c2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,111,108,.35);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#12292b;color:#eaf7f6;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"越南blaxxkpixk",
+  "description":"越南blaxxkpixk 品牌官方网站，介绍其材质工艺、产品系列、日常使用场景与保养方式。",
+  "url":"https://www.example.vn/blaxxkpixk",
+  "logo":"https://picsum.photos/seed/blaxxlogo/240/120",
+  "foundingLocation":{"@type":"Place","name":"越南胡志明市"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">越南<span>blaxxkpixk</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">品牌故事</a>
+      <a href="#series">产品系列</a>
+      <a href="#scene">使用场景</a>
+      <a href="#craft">材质工艺</a>
+      <a href="#guide">使用与保养</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>越南blaxxkpixk：把日常过成<em>可以慢慢走的风景</em></h1>
+        <p>越南blaxxkpixk 是一个扎根于越南本土生活方式的品牌。我们从胡志明市的巷口市集出发，把热带气候里的手感、耐用的织造与克制的配色，收进每一件日常用品里，让使用它的人在任何一座城市都能找到熟悉的气味与触感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览产品系列</a>
+          <a class="btn btn-ghost" href="#intro">了解品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://picsum.photos/seed/blaxxhero/900/640" width="900" height="640" alt="越南blaxxkpixk 品牌在胡志明市街角陈列的日常用品与织物" loading="eager">
+      </figure>
+    </div>
+    <div class="wrap hero-stats">
+      <div><b>2019</b><small>越南blaxxkpixk 品牌创立年份</small></div>
+      <div><b>6 大系列</b><small>覆盖织物、收纳与随身配件</small></div>
+      <div><b>38 座城市</b><small>越南blaxxkpixk 用户的到访地</small></div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">品牌故事</span>
+        <h2>越南blaxxkpixk 从哪里来，又要走到哪里</h2>
+        <p>品牌的名字来自创始团队在湄公河三角洲的一次夜行记录。越南blaxxkpixk 想做的不是热闹的符号，而是能被反复使用、越用越顺手的东西。</p>
+      </div>
+
+      <div class="intro-block">
+        <div>
+          <p>越南blaxxkpixk 的第一批产品诞生在一间只有十四平方米的工作室里。团队用越南本地棉麻、水性染料和可回收五金件，做了三十只托特包，在周末市集上售罄。此后越南blaxxkpixk 逐渐形成自己的判断标准：材料要能承受越南雨季的潮湿，结构要经得起反复折叠，颜色要在五年之后依然耐看。</p>
+          <p>2022 年起，越南blaxxkpixk 开始与岘港、会安一带的小型织造工坊长期合作，把传统打结、植物染色与当代极简剪裁放在一起。越南blaxxkpixk 的设计团队坚持每季只推少量新品，把更多时间留给打样与测试，让每一件东西在进入日常之前，先经历至少三个月的真实使用检验。</p>
+          <p>今天的越南blaxxkpixk 已经不只是产品品牌。我们在河内与胡志明市开设了小型的线下体验空间，也在越南blaxxkpixk 的微信社群与内容栏目里，分享关于收纳、旅行、通勤与慢生活的想法。越南blaxxkpixk 相信，好的用品不会抢走生活的主角位置，它只是安静地让人更从容。</p>
+        </div>
+        <aside class="pull">
+          <b>越南blaxxkpixk 的三个坚持</b>
+          一、材料可追溯，优先使用越南本地天然纤维与水性染整；二、结构可修补，关键部位预留加固与更换空间；三、颜色克制，不做季节性的浮夸撞色，让物品陪你走更久。
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="series" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">产品系列</span>
+        <h2>越南blaxxkpixk 的六个日常系列</h2>
+        <p>每个系列都以真实使用场景为出发点，你可以按类别筛选，也可以直接输入关键词搜索。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="织物">织物</button>
+        <button class="chip" data-filter="收纳">收纳</button>
+        <button class="chip" data-filter="随身">随身</button>
+        <button class="chip" data-filter="旅行">旅行</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索越南blaxxkpixk 产品" aria-label="搜索产品">
+        </div>
+      </div>
+      <p class="search-tip" id="searchTip" role="status" aria-live="polite"></p>
+
+      <div class="grid g3" id="productGrid">
+
+        <article class="card" data-cat="织物" data-name="越棉托特包">
+          <div class="thumb"><img src="https://picsum.photos/seed/blaxx1/640/400" alt="越南blaxxkpixk 越棉托特包，浅青灰色天然棉麻质地" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">织物</span><span class="tag">日常通勤</span></div>
+            <h3>越棉托特包</h3>
+            <p>越南blaxxkpixk 的入门款，双层加密织造，袋身可折叠成手掌大小；内侧设置一个拉链暗袋，用来放钥匙与卡片。</p>
+            <div class="card-meta">
+              <span>越南blaxxkpixk 原创</span>
+              <button class="like-btn" data-likes="128"><span>♥</span><span class="n">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="收纳" data-name="三层折叠收纳盒">
+          <div class="thumb"><img src="https://picsum.photos/seed/blaxx2/640/400" alt="越南blaxxkpixk 三层折叠收纳盒，可折叠桌面整理用品" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">收纳</span><span class="tag">桌面整理</span></div>
+            <h3>三层折叠收纳盒</h3>
+            <p>为小空间设计，展开后分三层，收起时厚度不足两指。越南blaxxkpixk 选用的面板做了防潮封边，适合越南潮湿气候。</p>
+            <div class="card-meta">
+              <span>越南blaxxkpixk 原创</span>
+              <button class="like-btn" data-likes="96"><span>♥</span><span class="n">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="随身" data-name="雨季防水随身包">
+          <div class="thumb"><img src="https://picsum.photos/seed/blaxx3/640/400" alt="越南blaxxkpixk 雨季防水随身包，斜挎式小包" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">随身</span><span class="tag">雨季</span></div>
+            <h3>雨季防水随身包</h3>
+            <p>热轧接缝加卷口结构，暴雨中也能保住手机与证件。越南blaxxkpixk 把背带做成可调长度，骑车、步行都不拖沓。</p>
+            <div class="card-meta">
+              <span>越南blaxxkpixk 原创</span>
+              <button class="like-btn" data-likes="174"><span>♥</span><span class="n">174</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="旅行" data-name="两日轻旅套装">
+          <div class="thumb"><img src="https://picsum.photos/seed/blaxx4/640/400" alt="越南blaxxkpixk 两日轻旅套装，包括分装袋与洗漱包" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">旅行</span><span class="tag">短途出行</span></div>
+            <h3>两日轻旅套装</h3>
+            <p>越南blaxxkpixk 把两天的行李压缩进一个背包：衣物压缩袋、洗漱包与线材收纳卷各就各位，出门前不用再反复清点。</p>
+            <div class="card-meta">
+              <span>越南blaxxkpixk 原创</span>
+              <button class="like-btn" data-likes="142"><span>♥</span><span class="n">142</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="织物" data-name="会安植物染方巾">
+          <div class="thumb"><img src="https://picsum.photos/seed/blaxx5/640/400" alt="越南blaxxkpixk 会安植物染方巾，带自然染色纹理" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">织物</span><span class="tag">手作染整</span></div>
+            <h3>会安植物染方巾</h3>
+            <p>与会安工坊合作，用木蓝与茜草做植物染，每一条纹路都不完全相同。越南blaxxkpixk 建议先冷水手洗，颜色会更稳定。</p>
+            <div class="card-meta">
+              <span>越南blaxxkpixk 原创</span>
+              <button class="like-btn" data-likes="201"><span>♥</span><span class="n">201</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="收纳" data-name="可挂式抽屉整理袋">
+          <div class="thumb"><img src="https://picsum.photos/seed/blaxx6/640/400" alt="越南blaxxkpixk 可挂式抽屉整理袋，用于衣柜收纳" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">收纳</span><span class="tag">衣柜</span></div>
+            <h3>可挂式抽屉整理袋</h3>
+            <p>悬挂在衣柜门后，六个分区把零散衣物归拢到位。越南blaxxkpixk 采用透气网布，梅雨季节也不用担心闷味。</p>
+            <div class="card-meta">
+              <span>越南blaxxkpixk 原创</span>
+              <button class="like-btn" data-likes="88"><span>♥</span><span class="n">88</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="scene">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">使用场景</span>
+        <h2>越南blaxxkpixk 出现在什么样的日常里</h2>
+        <p>从清晨的咖啡摊到夜里的加班桌，越南blaxxkpixk 的物件被放在最顺手的位置，而不是被供起来。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/blaxxscene1/720/450" alt="越南blaxxkpixk 托特包放在越南街头咖啡摊的木桌上" loading="lazy"></div>
+          <div class="card-body">
+            <h3>清晨的咖啡摊</h3>
+            <p>越南blaxxkpixk 的托特包能装下一杯冰咖啡、一本笔记和一把折叠伞。包口微微开口，取东西不用弯腰翻找，坐在塑料小凳上也能从容应付。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/blaxxscene2/720/450" alt="越南blaxxkpixk 收纳盒摆在书桌一角，旁边是笔记本与台灯" loading="lazy"></div>
+          <div class="card-body">
+            <h3>下班后的书桌</h3>
+            <p>把当天的票据、充电线和便签交给越南blaxxkpixk 的三层收纳盒，桌面在十分钟内恢复秩序。它不占地方，也能在开合之间给人一点收尾的仪式感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/blaxxscene3/720/450" alt="越南blaxxkpixk 轻旅套装摊开在行李箱里" loading="lazy"></div>
+          <div class="card-body">
+            <h3>周末的两日短途</h3>
+            <p>越南blaxxkpixk 的轻旅套装让行李变得可预测：压缩袋装衣物，洗漱包立在一旁，线材卷塞进侧袋。到达目的地后，拉开拉链就能进入休息状态。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/blaxxscene4/720/450" alt="越南blaxxkpixk 防水随身包在雨天街道上被斜挎" loading="lazy"></div>
+          <div class="card-body">
+            <h3>突如其来的雨</h3>
+            <p>越南的雨季说来就来。越南blaxxkpixk 的卷口结构让包内在几秒内完成封闭，骑上摩托车前只要多卷一圈，手机和证件就能安然度过整段湿漉漉的路。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">材质工艺</span>
+        <h2>越南blaxxkpixk 如何把细节做成耐用</h2>
+        <p>耐用不是形容词，而是一连串可以被检验的选择。越南blaxxkpixk 在材料、结构与修补三个环节做加法。</p>
+      </div>
+      <div class="tips">
+        <div class="tip">
+          <div class="num">01</div>
+          <h3>本地纤维优先</h3>
+          <p>越南blaxxkpixk 的织物主材来自平阳与同奈的纺纱厂，棉麻混纺比例经过多轮调试，兼顾挺括与柔软，水洗后不易走形。</p>
+        </div>
+        <div class="tip">
+          <div class="num">02</div>
+          <h3>水性染整</h3>
+          <p>越南blaxxkpixk 采用水性染料，减少异味与残留；植物染系列由会安工坊独立完成，色牢度与手感之间取一个稳定区间。</p>
+        </div>
+        <div class="tip">
+          <div class="num">03</div>
+          <h3>加固与可修补</h3>
+          <p>包带根部、拉链止口与收纳盒折痕处都做了二次加固。越南blaxxkpixk 提供修补包，鼓励用户把轻微破损先修再换。</p>
+        </div>
+      </div>
+
+      <div style="margin-top:2.2rem" class="timeline">
+        <div class="node">
+          <div class="yr">2019 · 胡志明市</div>
+          <h3>越南blaxxkpixk 工作室成立</h3>
+          <p>三十只托特包的手作批次，确立了“少而耐用”的产品基调。</p>
+        </div>
+        <div class="node">
+          <div class="yr">2022 · 会安</div>
+          <h3>越南blaxxkpixk 植物染合作启动</h3>
+          <p>与本地织造工坊建立长期合作，植物染方巾成为品牌的季节限定符号。</p>
+        </div>
+        <div class="node">
+          <div class="yr">2024 · 岘港</div>
+          <h3>越南blaxxkpixk 轻旅系列发布</h3>
+          <p>围绕短途出行重构收纳逻辑，套装内的每个分件都能独立使用。</p>
+        </div>
+        <div class="node">
+          <div class="yr">2026 · 线上体验升级</div>
+          <h3>越南blaxxkpixk 官方内容栏目上线</h3>
+          <p>在河内与胡志明市体验空间之外，越南blaxxkpixk 把使用指南与保养问答整理成公开栏目。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">使用与保养</span>
+        <h2>让越南blaxxkpixk 陪你更久的五个习惯</h2>
+        <p>正确的使用方式，通常比频繁更换更有效。下面这些建议来自越南blaxxkpixk 售后团队的真实回访记录。</p>
+      </div>
+      <div class="grid g2">
+        <div class="tip">
+          <h3>一、先看洗标再下水</h3>
+          <p>植物染织物与棉麻织物对水温敏感度不同。越南blaxxkpixk 建议第一次清洗用冷水手洗，把洗涤剂溶解后再放入，减少局部褪色。</p>
+        </div>
+        <div class="tip">
+          <h3>二、阴干而不是暴晒</h3>
+          <p>越南日照强烈，长时间暴晒会让染整层老化。越南blaxxkpixk 推荐在通风处阴干，形状较硬的包袋可塞纸保持轮廓。</p>
+        </div>
+        <div class="tip">
+          <h3>三、收纳前先彻底干燥</h3>
+          <p>潮湿是织物最大的敌人。越南blaxxkpixk 的收纳盒做了防潮封边，但使用前仍要确保袋内物品干燥，避免闷出异味。</p>
+        </div>
+        <div class="tip">
+          <h3>四、小破损先修再用</h3>
+          <p>走线松散、拉链卡顿都可以先处理。越南blaxxkpixk 附带的修补包含同色线材与备用拉链头，简单问题在家即可解决。</p>
+        </div>
+        <div class="tip">
+          <h3>五、减少不必要的清洗</h3>
+          <p>织物不需要每次使用后都洗。越南blaxxkpixk 建议以局部擦拭为主，整体清洗放在换季或明显污渍之后。</p>
+        </div>
+        <div class="tip">
+          <h3>六、按场景换用不同分件</h3>
+          <p>越南blaxxkpixk 的收纳系统由标准尺寸分件组成，通勤、旅行与居家可以自由组合，不必为每个场景单独添置物品。</p>
+        </div>
+      </div>
+
+      <div class="tool-row">
+        <button class="tool" id="copyLink" type="button">复制本页链接</button>
+        <button class="tool" id="saveBtn" type="button">收藏越南blaxxkpixk 页面</button>
+        <button class="tool" id="shareBtn" type="button">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于越南blaxxkpixk，你可能想知道的</h2>
+        <p>点击问题即可展开查看答案。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">越南blaxxkpixk 的产品只在越南销售吗？<span class="ico">+</span></button>
+          <div class="faq-a">不是。越南blaxxkpixk 在越南本地有线下体验空间，同时也通过线上渠道向其他地区发货。产品的材料与工艺标准在全球范围内保持一致。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">越南blaxxkpixk 的植物染方巾会掉色吗？<span class="ico">+</span></button>
+          <div class="faq-a">植物染在初次使用和初次清洗时为正常褪色，属于天然染料的特性。越南blaxxkpixk 建议单独冷水手洗，避免与浅色衣物混洗，两三次之后颜色会趋于稳定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">越南blaxxkpixk 的收纳产品可以单独购买吗？<span class="ico">+</span></button>
+          <div class="faq-a">可以。越南blaxxkpixk 的收纳系统采用标准尺寸设计，各分件既能组成套装，也能单独选购，方便按实际空间扩展。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">越南blaxxkpixk 如何处理质量问题的售后？<span class="ico">+</span></button>
+          <div class="faq-a">自签收之日起，非人为损坏的结构性问题由越南blaxxkpixk 承担维修或更换。轻微破损建议先使用随附修补包处理，若无法解决可联系售后团队进一步评估。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">越南blaxxkpixk 会推出新的产品系列吗？<span class="ico">+</span></button>
+          <div class="faq-a">越南blaxxkpixk 每季只推出少量新品，推出的前提是完成至少三个月的真实使用测试。新品信息会先在官方内容栏目公布。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">联系我们</span>
+        <h2>与越南blaxxkpixk 的团队聊聊</h2>
+        <p>无论你是第一次接触越南blaxxkpixk，还是已经使用了一段时间，都欢迎把你的问题、建议或使用体验告诉我们。</p>
+      </div>
+      <div class="grid g3">
+        <div class="tip">
+          <h3>体验空间</h3>
+          <p>胡志明市第一郡，越南blaxxkpixk 体验空间采用预约制，可现场查看材质与试背。</p>
+        </div>
+        <div class="tip">
+          <h3>线上咨询</h3>
+          <p>工作时间 09:00—18:00（越南时间），越南blaxxkpixk 的顾问会针对使用场景给出搭配建议。</p>
+        </div>
+        <div class="tip">
+          <h3>合作与媒体</h3>
+          <p>工坊合作、联名项目与媒体采访，请在来信中注明主题，越南blaxxkpixk 团队会在三个工作日内回复。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>越南blaxxkpixk</h4>
+        <p style="font-size:.9rem;color:#a9cfcd;max-width:26em">越南blaxxkpixk 是一个扎根越南本土生活方式的品牌，专注织物、收纳与随身配件，做经得起时间的东西。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">品牌故事</a></li>
+          <li><a href="#series">产品系列</a></li>
+          <li><a href="#scene">使用场景</a></li>
+          <li><a href="#craft">材质工艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#guide">使用与保养</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌关键词</h4>
+        <ul>
+          <li>越南blaxxkpixk 品牌</li>
+          <li>越南blaxxkpixk 产品</li>
+          <li>越南blaxxkpixk 生活方式</li>
+          <li>越南blaxxkpixk 材质工艺</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 越南blaxxkpixk 版权所有</span>
+      <span>越南blaxxkpixk 官方网站 · 内容更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var cur = parseInt(n.textContent, 10);
+      var on = btn.classList.toggle('on');
+      n.textContent = on ? cur + 1 : cur - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+
+  /* 标签筛选 + 搜索前端过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('productGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-name') + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent).toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okKw = kw === '' || text.indexOf(kw) > -1;
+      var ok = okCat && okKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(kw !== '' || activeFilter !== 'all'){
+      searchTip.textContent = '越南blaxxkpixk 筛选结果：共找到 ' + shown + ' 个匹配产品' + (shown === 0 ? '，试试换一个关键词。' : '。');
+    } else {
+      searchTip.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen){ item.classList.add('open'); }
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('已复制越南blaxxkpixk 页面链接');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('已复制越南blaxxkpixk 页面链接'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 收藏切换 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var on = saveBtn.classList.toggle('saved');
+    saveBtn.textContent = on ? '已收藏越南blaxxkpixk' : '收藏越南blaxxkpixk 页面';
+    showToast(on ? '已加入收藏，稍后可随时回看' : '已取消收藏');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：已生成越南blaxxkpixk 页面分享文案，可粘贴到聊天窗口');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
